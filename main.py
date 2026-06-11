@@ -99,6 +99,10 @@ def update_price_and_quantity():
             product["price"]=new_price,
             product["quantity"]=new_quantity,
             product["total_inventory"]=new_total_inventory
+            print("Cập nhật thành công!")
+            break
+    else:
+        print("Không tìm thấy sản phẩm!")
 
 def main():
     while True:
